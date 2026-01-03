@@ -1,0 +1,15 @@
+export const IOCTYPES = {
+  IUnitOfService: Symbol.for("IUnitOfService"),
+  IHttpService: Symbol.for("IHttpService"),
+  IErrorHandlerService: Symbol.for("IErrorHandlerService"),
+  IDateTimeService: Symbol.for("IDateTimeService"),
+  IAccountService: Symbol.for("IAccountService"),
+  IUserService: Symbol.for("IUserService"),
+  IMiscellaneousService: Symbol.for("IMiscellaneousService"),
+  ICountryService: Symbol.for("ICountryService"),
+  IBookingService: Symbol.for("IBookingService"),
+  IPurposeService: Symbol.for("IPurposeService"),
+  ITypesService: Symbol.for("ITypesService"),
+  IRoomOrHallService: Symbol.for("IRoomOrHallService"),
+  IResourceService: Symbol.for("IResourceService"),
+};
